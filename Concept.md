@@ -2,7 +2,6 @@
 
 In the beginning I had a hard time coming up with an idea of what I wanted to do. I needed to make a matching app and I couldn't think of anything other than making a dating app. Since I didn't want to build a dating app, I decided to research more. I started browsing the internet and the App Store for inspiration.
 
-"https://www.cronj.com/blog/top-61-business-app-ideas/"
 After navigating [this website](https://www.cronj.com/blog/top-61-business-app-ideas/) for a while, a few ideas came to mind. These ideas are as follows:
 
 1. People who have the same hobby can match and communicate with each other.
