@@ -10,7 +10,9 @@
 
 ## Configuration
 * [Version Control]()
-* [Local Dev Environment]()
+* [Text Editor]()
+* [Command Line]()
+* [Coding standards]()
 * [Linters and Standards]()
 * [Deployment]()
 
