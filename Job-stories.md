@@ -1,4 +1,3 @@
-# Job Stories
 
 🐰 When I open the app, I want to be able to create a profile, so others can see who I am.
 
