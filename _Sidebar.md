@@ -5,8 +5,8 @@
 * [Concept & Target Audience ✨](https://github.com/Sensinki/Blok-tech/wiki/Concept#concept)
 * [Job Stories ✨](https://github.com/Sensinki/Blok-tech/wiki/Job-Stories)
 * [Requirements ✨](https://github.com/Sensinki/Blok-tech/wiki/Requirement-List-%F0%9F%8C%B8#requirement-list-)
-* [Design & Styling ✨]()
-* [Interface ✨]()
+* [Design & Styling ✨](https://github.com/Sensinki/Blok-tech/wiki/Design-&-Styling-%E2%9C%A8)
+* [Interface ✨](https://github.com/Sensinki/Blok-tech/wiki/Interface-%E2%9C%A8)
 
 ## Configuration
 * [Version Control]()
