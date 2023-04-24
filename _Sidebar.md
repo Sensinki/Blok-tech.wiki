@@ -13,8 +13,8 @@
 * [Text Editor 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Text-Editor-%F0%9F%95%B9%EF%B8%8F)
 * [Command Line 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Command-Line-%F0%9F%95%B9%EF%B8%8F)
 * [Coding Standards 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Coding-Standarts-%F0%9F%95%B9%EF%B8%8F)
-* [Linters and Standards 🕹️]()
-* [Deployment 🕹️]()
+* [Linters and Standards 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Linters-and-Standards-%F0%9F%95%B9%EF%B8%8F)
+* [Deployment 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Deployment-%F0%9F%95%B9%EF%B8%8F)
 
 ## Server-side
 * [Templating Engine]()
