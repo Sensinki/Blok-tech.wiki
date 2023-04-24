@@ -8,7 +8,7 @@ Maybe I can filter this gamer friend they are looking for by the closest ones in
 ## Target audience
 People who spend/love to spend their time playing online games 
 
-## Main interactions
+## Main interaction ideas
 * Account (registration)
 * What are your interests? (Who are you?)
 * Chatting
