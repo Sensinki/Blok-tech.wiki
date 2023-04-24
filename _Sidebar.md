@@ -1,5 +1,5 @@
-## [Home](https://github.com/Sensinki/Blok-tech/wiki)
-## Concept
+## [Home 🏠 ](https://github.com/Sensinki/Blok-tech/wiki)
+## Concept 💡 
 
 * [Idea generation ✨](https://github.com/Sensinki/Blok-tech/wiki/Idea-generation)
 * [Concept and target audience ✨](https://github.com/Sensinki/Blok-tech/wiki/Concept#concept)
