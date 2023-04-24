@@ -17,16 +17,16 @@
 * [Deployment 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Deployment-%F0%9F%95%B9%EF%B8%8F)
 
 ## Server-side
-* [Templating Engine 💾]()
-* [Application Structure 💾]()
-* [Database Structure 💾]()
+* [Templating Engine 💾](https://github.com/Sensinki/Blok-tech/wiki/Templating-Engine-%F0%9F%92%BE)
+* [Application Structure 💾](https://github.com/Sensinki/Blok-tech/wiki/Application-Structure-%F0%9F%92%BE)
+* [Database Structure 💾](https://github.com/Sensinki/Blok-tech/wiki/Database-Structure-%F0%9F%92%BE)
 
 ## Client-side
-* [Progressive Enhancement 💻]()
-* [API's Research 💻]()
-* [Client-side Component 💻]()
+* [Progressive Enhancement 💻](https://github.com/Sensinki/Blok-tech/wiki/Progressive-Enhancement-%F0%9F%92%BB)
+* [API's Research 💻](https://github.com/Sensinki/Blok-tech/wiki/API's-Research-%F0%9F%92%BB)
+* [Client-side Component 💻](https://github.com/Sensinki/Blok-tech/wiki/Client-side-Component-%F0%9F%92%BB)
 
 ## Meta 
-* [Feedback 🎓]()
-* [Process 🎓]()
-* [Resources 🎓]()
+* [Feedback 🎓](https://github.com/Sensinki/Blok-tech/wiki/Feedback-%F0%9F%8E%93)
+* [Process 🎓](https://github.com/Sensinki/Blok-tech/wiki/Process-%F0%9F%8E%93)
+* [Resources 🎓](https://github.com/Sensinki/Blok-tech/wiki/Resources-%F0%9F%8E%93)
