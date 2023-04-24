@@ -1,4 +1,3 @@
-# Concept
 
 ## Matching app for gamers 
 Since gamers are always at the computer, they may have difficulty finding friends outside of the game. I wanted to make sure they find a friend to spend time with while playing games.
