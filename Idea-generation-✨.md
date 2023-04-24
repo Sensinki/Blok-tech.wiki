@@ -1,4 +1,3 @@
-# Idea generation :sparkles:
 
 In the beginning I had a hard time coming up with an idea of what I wanted to do. I needed to make a matching app and I couldn't think of anything other than making a dating app. Since I didn't want to build a dating app, I decided to research more. I started browsing the internet and the App Store for inspiration.
 
