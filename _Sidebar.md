@@ -17,16 +17,16 @@
 * [Deployment 🕹️](https://github.com/Sensinki/Blok-tech/wiki/Deployment-%F0%9F%95%B9%EF%B8%8F)
 
 ## Server-side
-* [Templating Engine]()
-* [Application Structure]()
-* [Database Structure]()
+* [Templating Engine 💾]()
+* [Application Structure 💾]()
+* [Database Structure 💾]()
 
 ## Client-side
-* [Progressive Enhancement]()
-* [API's Research]()
-* [Client-side Component]()
+* [Progressive Enhancement 💻]()
+* [API's Research 💻]()
+* [Client-side Component 💻]()
 
 ## Meta 
-* [Feedback]()
-* [Process]()
-* [Resources]()
+* [Feedback 🎓]()
+* [Process 🎓]()
+* [Resources 🎓]()
