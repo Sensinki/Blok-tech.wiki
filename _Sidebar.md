@@ -1,3 +1,4 @@
+## [Home](https://github.com/Sensinki/Blok-tech/wiki)
 ## [Concept](https://github.com/Sensinki/Blok-tech/wiki/Concept#concept)
 
 * [Idea generation ✨](https://github.com/Sensinki/Blok-tech/wiki/Idea-generation)
