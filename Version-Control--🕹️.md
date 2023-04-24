@@ -11,3 +11,17 @@ Did you encouter any problems while setting up GitHub?
 
 Are you using SSH or personal access token?
 Did you have any merge conflicts or problems when merging?
+
+
+## Git
+info 
+
+### How do I use?
+welke commands ofzo
+what is my routine
+
+## GitHub
+
+### SSH
+
+
