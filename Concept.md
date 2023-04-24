@@ -13,3 +13,4 @@ People who spend/love to spend their time playing online games
 * What are your interests? (Who are you?)
 * Chatting
 * Dark mode
+* Filter
