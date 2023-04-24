@@ -9,7 +9,7 @@ Maybe I can filter this gamer friend they are looking for by the closest ones in
 People who spend/love to spend their time playing online games 
 
 ## Main interactions
-* Acoount (registration)
+* Account (registration)
 * What are your interests? (Who are you?)
 * Chatting
 * Dark mode
