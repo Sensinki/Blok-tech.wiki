@@ -1,5 +1,6 @@
 Must have 
-* s
+* Inloggen
+* Dark mode 
 
 Should have 
 * s
