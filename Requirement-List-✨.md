@@ -1,9 +1,9 @@
 Must have 
-* Inloggen
-* Dark mode 
+* Sign in/up
+* Log in an account 
 
 Should have 
-* s
+* Game foto's uit een API
 
 Could have 
-* s
+* Dark mode
