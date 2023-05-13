@@ -3,7 +3,7 @@ In the beginning I had a hard time coming up with an idea of what I wanted to do
 
 After navigating [this website](https://www.cronj.com/blog/top-61-business-app-ideas/) for a while, a few ideas came to mind. These ideas are as follows:
 
-![ideeen](https://www.behance.net/gallery/170547397/Ideeen-blok-tech)
+![ideeen]()
 
 1. People who have the same hobby can match and communicate with each other.
 2. People who have pets look for another pet to match their pets.
