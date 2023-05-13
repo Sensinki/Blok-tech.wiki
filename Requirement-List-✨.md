@@ -1,2 +1,9 @@
-![requirements list](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/requirements-list.png)
+🐰 Must have 
+* Sign up form with name, age, e-mail, password
+* Login an account 
 
+🐰 Should have 
+* Game foto's uit een API
+
+🐰 Could have 
+* Dark mode
