@@ -9,4 +9,5 @@ After navigating [this website](https://www.cronj.com/blog/top-61-business-app-i
 4. A friend application that will facilitate language learning for someone who has difficulty learning a language alone.
 5. Study buddy app for people who are motivated to study together.
 
+
 Among these 5 ideas, I like the game partner idea the most and I want to move on with this concept.
