@@ -3,7 +3,7 @@
 ## Concept 
 * [Idea Generation ✨](https://github.com/Sensinki/Blok-tech/wiki/Idea-generation-%E2%9C%A8)
 * [Concept & Target Audience ✨](https://github.com/Sensinki/Blok-tech/wiki/Concept-&-Target-Audience-%E2%9C%A8)
-* [Similar Apps ✨](https://github.com/Sensinki/Blok-tech/wiki/Similar-Apps-Websites-%E2%9C%A8)
+* [Similar Apps ✨](https://github.com/Sensinki/Blok-tech/wiki/Similar-Apps-%E2%9C%A8)
 * [Job Stories ✨](https://github.com/Sensinki/Blok-tech/wiki/Job-stories-%E2%9C%A8)
 * [Requirements ✨](https://github.com/Sensinki/Blok-tech/wiki/Requirement-List-%E2%9C%A8)
 * [Design & Styling ✨](https://github.com/Sensinki/Blok-tech/wiki/Design-&-Styling-%E2%9C%A8)
