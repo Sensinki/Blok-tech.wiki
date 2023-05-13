@@ -1,9 +1,2 @@
-Must have 
-* Sign in/up
-* Log in an account 
+![requirements list](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/requirements-list.png)
 
-Should have 
-* Game foto's uit een API
-
-Could have 
-* Dark mode
