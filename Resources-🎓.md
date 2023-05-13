@@ -1,5 +1,8 @@
 
 ## Week 1
+* https://nodejs.dev/en/learn/introduction-to-nodejs/
+* https://zellwk.com/blog/frontend-vs-backend/
+
 
 ## Week 2
 * https://handlebarsjs.com/guide/#what-is-handlebars
