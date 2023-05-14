@@ -1,4 +1,5 @@
-info 
+The feature I chose was creating a new account and logging in with that account. Lo-fi, me-fi and hi-fi can be seen below. 
+Hi-fi is the last product.
 
 ## Lo-Fi 
 
