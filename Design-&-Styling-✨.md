@@ -29,8 +29,4 @@ Sigmar for call to actions, Montserrat is for regular texts
 ### Icons
 Alle icons from [this link](https://www.flaticon.com/authors/bombasticon-studio/basic-outline?author_id=458&type=standard)
 
-* ![home](https://github.com/Sensinki/Blok-tech/blob/main/static/images/home.png)
-* ![search](https://github.com/Sensinki/Blok-tech/blob/main/static/images/magnifying-glass.png)
-* ![discover](https://github.com/Sensinki/Blok-tech/blob/main/static/images/compass.png)
-* ![chat](https://github.com/Sensinki/Blok-tech/blob/main/static/images/balloon-speech.png)
-* ![profile](https://github.com/Sensinki/Blok-tech/blob/main/static/images/account.png)
+![home](https://github.com/Sensinki/Blok-tech/blob/main/static/images/home.png) ![search](https://github.com/Sensinki/Blok-tech/blob/main/static/images/magnifying-glass.png) ![discover](https://github.com/Sensinki/Blok-tech/blob/main/static/images/compass.png) ![chat](https://github.com/Sensinki/Blok-tech/blob/main/static/images/balloon-speech.png) ![profile](https://github.com/Sensinki/Blok-tech/blob/main/static/images/account.png)
