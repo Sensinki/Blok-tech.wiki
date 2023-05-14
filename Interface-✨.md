@@ -1,11 +1,13 @@
 info 
 
 ## Lo-Fi 
-![welcome page](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/Welcome.png) 
-![create page](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/Create.png)
+
+![lo-fi designs](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/lofi.png)
 
 ## Me-Fi 
-image 
+
+![me-fi designs](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/mefi.png) 
 
 ## Hi-Fi
-image
+
+![hi-fi images (the real website)](#)
