@@ -1,7 +1,8 @@
 info 
 
 ## Lo-Fi 
-image 
+![welcome page](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/Welcome.png) 
+![create page](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/Create.png)
 
 ## Me-Fi 
 image 
