@@ -6,7 +6,7 @@ info
 
 ## Me-Fi 
 
-![me-fi designs](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/mefi.png) 
+![me-fi designs](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/me-fi.png) 
 
 ## Hi-Fi
 
