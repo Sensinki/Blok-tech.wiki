@@ -14,6 +14,8 @@ With this table, I want to see which text editor is better for me. I started cod
 ### Extensions
 **ESlint:** ESlint statically analyzes my code to quickly find problems. I can create my own linting rules.
 
+**Prettier- Code formatter:** Prettier is a formatter, this makes sure the code is consistent and clear.
+
 **Live server:** I didn't need this extension much because I created my own server in this project.
 
 ## Resources
