@@ -7,6 +7,8 @@ In this project we use GIT as version control. Git is an environment that I am f
 
 ## Why Git?
 ![git branches](https://blog.cpanel.com/wp-content/uploads/2018/05/image2018-2-8_17-46-1.png)
+https://blog.cpanel.com/git-version-control-series-what-is-git/
+https://www.softwaretestinghelp.com/version-control-software/#1_Git
 
 * Free to use 
 * Open source
