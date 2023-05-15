@@ -7,8 +7,6 @@ In this project we use GIT as version control. Git is an environment that I am f
 
 ## Why Git?
 ![git branches](https://blog.cpanel.com/wp-content/uploads/2018/05/image2018-2-8_17-46-1.png)
-https://blog.cpanel.com/git-version-control-series-what-is-git/
-https://www.softwaretestinghelp.com/version-control-software/#1_Git
 
 * Free to use 
 * Open source
@@ -22,7 +20,6 @@ https://www.softwaretestinghelp.com/version-control-software/#1_Git
 * ...
 
 ## Git commands 
-https://dev.to/neshaz/git-commands-ultimate-tutorial-part-2-7ko 
 
 `git config`: to configure the author's name, email address etc.
 
@@ -44,7 +41,6 @@ https://dev.to/neshaz/git-commands-ultimate-tutorial-part-2-7ko
 
 
 ## SSH
-https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it#:~:text=SSH%20or%20Secure%20Shell%20is,web%20pages)%20and%20share%20data. 
 ### What is ssh?
 SSH (Secure Shell), is a network communication protocol that allows two computers to interact and exchange data. The connection between the two machines is secured by default via ssh, making it acceptable for usage on insecure networks.
 
