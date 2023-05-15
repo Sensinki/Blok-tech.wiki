@@ -1,7 +1,10 @@
 
 ## Week 1
+* https://www.cronj.com/blog/top-61-business-app-ideas/
+* https://www.codewithmike.com/do-gamers-share-personality-traits/#:~:text=One%20study%20based%20on%20gaming,their%20game%2C%20and%20creative%20immersion.
 * https://nodejs.dev/en/learn/introduction-to-nodejs/
 * https://zellwk.com/blog/frontend-vs-backend/
+
 
 
 ## Week 2
@@ -12,6 +15,14 @@
 * https://www.freecodecamp.org/news/using-prettier-and-jslint/
 * https://eslint.org/docs/latest/rules/
 * https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
+* https://blog.cpanel.com/git-version-control-series-what-is-git/ https://www.softwaretestinghelp.com/version-control-software/#1_Git
+* https://dev.to/neshaz/git-commands-ultimate-tutorial-part-2-7ko
+* https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it#:~:text=SSH%20or%20Secure%20Shell%20is,web%20pages)%20and%20share%20data
+* https://gametree.me/
+* https://www.playsum.live/
+* https://noobly.xyz/
+* https://www.flaticon.com/authors/bombasticon-studio/basic-outline?author_id=458&type=standard
+
 
 ### To connect mongoose to node.js (en .env)
 * https://www.npmjs.com/package/dotenv
