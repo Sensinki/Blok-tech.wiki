@@ -34,41 +34,33 @@ https://dev.to/neshaz/git-commands-ultimate-tutorial-part-2-7ko
 
 `git add .`: to add all files in the working directory to the index
 
-`git commit -m ":<emojiname>: commit message"`: to take all the changes written in the index to the HEAD branch with a -m message
+`git commit -m "message"`: to take all the changes written in the index to the HEAD branch with a -m message
 
 `git push`: to push all changes to the remote repository
 
 `git reset`: to reset the index and working directory to the state of the last commit
 
 
-## How I use Git
+## SSH
+https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it#:~:text=SSH%20or%20Secure%20Shell%20is,web%20pages)%20and%20share%20data. 
+### What is ssh?
+SSH (Secure Shell), is a network communication protocol that allows two computers to interact and exchange data. The connection between the two machines is secured by default via ssh, making it acceptable for usage on insecure networks.
 
+_I used ssh in this project. Because of my previous experience with ssh, I realized that it was much easier to use than http, so I gave up using http and switched to ssh._
 
-
-Write about how you version control your application.
-
-Do you use different branches for different features?
-How do you write your commit messages?
-When do you commit?
-Additionally you can explain how you use GitHub.
-
-Do you use the commandline and what commands do you typically use?
-Do you use a GUI or the version control build into your code editor?
-Did you encouter any problems while setting up GitHub?
-
-Are you using SSH or personal access token?
-Did you have any merge conflicts or problems when merging?
-
-
-## Git
-info 
-
-### How do I use?
-welke commands ofzo
-what is my routine
 
 ## GitHub
 
-### SSH
+I use the Terminal to process the files to GitHub, because  I can process them faster and it's easier for me to use. I commit the information to GitHub using the Command Line like this:
+
+1. `ls`
+2. `cd <directoryname>`
+3. `git status`
+4. `git pull //not always`
+5. `git add .`
+6. `git commit -m ":<emojiname>: message"`
+7. `git push`
+8. `git status`
+
 
 
