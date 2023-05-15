@@ -6,7 +6,7 @@ Without background and name
 
 ![Just logo](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/logo.png) 
 
-Without background
+Without background and with name
 
 ![logo with name](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/logo-name.png)
 
