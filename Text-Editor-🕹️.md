@@ -12,8 +12,13 @@ With this table, I want to see which text editor is better for me. I started cod
 ![vs code](https://pbs.twimg.com/media/FCJ3c67VkAAJfiV?format=jpg&name=large)
 
 ### Extensions
-**ESlint:** 
+**ESlint:** ESlint statically analyzes my code to quickly find problems. I can create my own linting rules.
 
-**Live server:**
+**Live server:** I didn't need this extension much because I created my own server in this project.
 
 ## Resources
+* https://en.wikipedia.org/wiki/Comparison_of_text_editors
+* https://codementorio.medium.com/best-text-editor-atom-vs-sublime-vs-visual-studio-code-vs-vim-85b651d36665
+* https://www.crazyegg.com/blog/atom-vs-visual-studio-code/
+* https://www.softwaretestinghelp.com/visual-studio-code-vs-atom/
+* https://eslint.org/
