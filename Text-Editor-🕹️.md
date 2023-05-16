@@ -1,10 +1,12 @@
 A text editor is a sort of computer application that allows you to edit text.There are different types of text editors. I am recently using Visual Studio Code. But I also wanted to compare other interesting text editors with each other.
 
-| Text editors  | Cost | Easy to use | Tutorials | Installation | Comfortable |
-| --- | --- | --- | --- | --- | --- |
-| Visual Studio Code  | free  | yes | really easy to find | easy | yes |
-| Atom  | free  | yes | easy to find | easy | never used |
-| Sublime Text | $90 | yes | easy to find | not sure | never used |
+| Text editors | Visual Studio Code | Atom | Sublime Text |
+| --- | --- | --- | --- | 
+| **Cost** | free | free | $90 |
+| **Easy to use** | ++ | + | +/- |
+| **Tutorials** | really easy to find | easy to find | easy to find |
+| **Installation** | easy | easy | not sure |
+| **Comfortable** | yes | never used | never used |
 
 With this table, I want to see which text editor is better for me. I started coding with Visual Studio Code and I am really comfortable with it. That's why I kept using it, but I also wanted to learn about other text editors. In the resources, the websites that I made research can find in the resources.
 
