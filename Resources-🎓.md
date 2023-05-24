@@ -1,11 +1,7 @@
 
 ## Week 1
-* https://www.cronj.com/blog/top-61-business-app-ideas/
-* https://www.codewithmike.com/do-gamers-share-personality-traits/#:~:text=One%20study%20based%20on%20gaming,their%20game%2C%20and%20creative%20immersion.
 * https://nodejs.dev/en/learn/introduction-to-nodejs/
 * https://zellwk.com/blog/frontend-vs-backend/
-
-
 
 ## Week 2
 * https://handlebarsjs.com/guide/#what-is-handlebars
