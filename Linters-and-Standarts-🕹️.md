@@ -24,3 +24,6 @@ I used this version while this project:
 
 You can install it with help from [this website](https://prettier.io/docs/en/install.html) or use your text editor extensions. I am using Visual Studio code so I installed it from there.
 
+#### Sources 
+* https://prettier.io/docs/en/install.html
+* https://www.npmjs.com/package/eslint#installation-and-usage
