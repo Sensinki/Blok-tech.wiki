@@ -28,5 +28,4 @@
 
 ## Meta 
 * [Feedback 🎓](https://github.com/Sensinki/Blok-tech/wiki/Feedback-%F0%9F%8E%93)
-* [Process 🎓](https://github.com/Sensinki/Blok-tech/wiki/Process-%F0%9F%8E%93)
 * [Resources 🎓](https://github.com/Sensinki/Blok-tech/wiki/Resources-%F0%9F%8E%93)
