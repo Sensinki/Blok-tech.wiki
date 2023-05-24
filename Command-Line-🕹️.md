@@ -12,3 +12,5 @@ CLI, a command line interface is a computer program that runs on text-based inpu
 
 ![cheatsheet](https://www.git-tower.com/blog/media/pages/posts/command-line-cheat-sheet/7c0f8706c6-1683281621/command-line-cheat-sheet-large01.png)
 
+#### Sources 
+* https://training.github.com/downloads/github-git-cheat-sheet/
