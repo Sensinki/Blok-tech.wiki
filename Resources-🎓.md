@@ -4,7 +4,7 @@
 * https://zellwk.com/blog/frontend-vs-backend/
 
 ## Week 2
-
+During the 2nd week I worked with the wiki. All sources are at the bottom of the pages. 
 
 ## Week 3
 * https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
