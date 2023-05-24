@@ -1,6 +1,6 @@
 Version control is a method of tracking code changes so that if something goes wrong, people can compare multiple code versions and rollback to any prior version that they desire. It is absolutely necessary where numerous developers are constantly working on/changing the source code.
 
-## GIT 
+## [GIT](https://git-scm.com/) 
 ![git](https://git-scm.com/images/logo@2x.png)
 
 In this project we use GIT as version control. Git is an environment that I am familiar with and is also popular, which makes it easy for me to use.
@@ -60,5 +60,9 @@ I use the Terminal to process the files to GitHub, because  I can process them f
 7. `git push`
 8. `git status`
 
-
+### Source 
+* https://blog.cpanel.com/git-version-control-series-what-is-git/ https://www.softwaretestinghelp.com/version-control-software/#1_Git
+* https://dev.to/neshaz/git-commands-ultimate-tutorial-part-2-7ko
+* https://www.ucl.ac.uk/isd/what-ssh-and-how-do-i-use-it#:~:text=SSH%20or%20Secure%20Shell%20is,web%20pages)%20and%20share%20data
+* https://git-scm.com/
 
