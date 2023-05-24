@@ -10,4 +10,4 @@
 * When he/she have done everything he/she want to do, he/she can log out of his/her account by pressing the "log out" button.
 
 ## What is happening with data?
-I am still working on it. The code is not exactly working right now :(
+I am still working on it. The code is not working correctly at this moment :(
