@@ -1,11 +1,11 @@
-**🐰 Must have **
+**🐰 Must have**
 * Sign up form with name, username , e-mail and password
 * Login an account 
 * Logout an account
 
-**🐰 Should have **
+**🐰 Should have**
 * Game foto's uit een API
 
 
-**🐰 Could have **
+**🐰 Could have**
 * Dark mode
