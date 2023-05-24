@@ -27,3 +27,5 @@ You can install it with help from [this website](https://prettier.io/docs/en/ins
 #### Sources 
 * https://prettier.io/docs/en/install.html
 * https://www.npmjs.com/package/eslint#installation-and-usage
+* https://www.freecodecamp.org/news/using-prettier-and-jslint/
+* https://eslint.org/docs/latest/rules/
