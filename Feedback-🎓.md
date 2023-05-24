@@ -1,8 +1,7 @@
+## Feedback of Ivo Nijhuis
 
-## Week 1
+11-05-2023
 
-## Week 2
+Your files look neat. But you need to improve the wiki more and you can compare products with methods like tables. That way you can better show what you are doing and why. 
 
-## Week 3
-
-## Week 4
+You also have the structure of the readme file, but don't forget that you need to fill it in before you submit it.
