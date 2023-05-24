@@ -6,3 +6,6 @@ After navigating [this website](https://www.cronj.com/blog/top-61-business-app-i
 ![ideeen](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/idee.png)
 
 Among these 5 ideas, I like the gamer idea (idee 3) the most and I want to move on with this concept.
+
+## Sources
+* https://www.cronj.com/blog/top-61-business-app-ideas/
