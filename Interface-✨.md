@@ -15,7 +15,7 @@ Hi-fi is the last product.
 ![hi-fi images](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-welcome.png)
 
 #### Mobile display
-<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-welcome-mobile.png" height="600px" alt="welcome mobile">
-<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-sign-up-mobile.png" height="600px" alt="sign up mobile">
-<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-login-mobile.png" height="600px" alt="login mobile">
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-welcome-mobile.png" height="500px" alt="welcome mobile">
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-sign-up-mobile.png" height="500px" alt="sign up mobile">
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/hi-fi-login-mobile.png" height="500px" alt="login mobile">
 
