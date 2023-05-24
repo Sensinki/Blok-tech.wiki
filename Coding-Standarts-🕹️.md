@@ -5,7 +5,7 @@ Having a coding standart is helpful for everyone who wants to use a project. The
 ### Files and folders
 I made a screenshot of the layout of the files, so that can be understood. You can check it from here:
 
-![files](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/files.png)
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/files.png" height="600px" alt="files order">
 
 
 ### Comments
