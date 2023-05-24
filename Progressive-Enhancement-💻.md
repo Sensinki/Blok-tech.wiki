@@ -3,7 +3,6 @@ Progressive enhancement improves the user's experience. You can do this by provi
 
 So Progressive Enhancement enables the user experience to be improved, you do this using client-side javascript. You can build components that enable the user experience to be improved.
 
-https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 ## Why to use?
 * provides a baseline of essential content
 * provides a baseline of essential functionality
@@ -18,10 +17,13 @@ HTML is the most basic file that user can see, there is no styling or any other 
 
 ## Examples of Progressive Enhancement 
 ### example 1
-![example1](#)
+![example1 (coming soon)](#)
 
 ### example 2
-![example2](#)
+![example2 (coming soon)](#)
 
 My Progressive Enhancement
 Did you make any sketches of your progressive enhancement idea?
+
+## Sources 
+* https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
