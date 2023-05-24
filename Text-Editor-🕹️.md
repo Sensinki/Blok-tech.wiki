@@ -26,3 +26,4 @@ With this table, I want to see which text editor is better for me. I started cod
 * https://www.crazyegg.com/blog/atom-vs-visual-studio-code/
 * https://www.softwaretestinghelp.com/visual-studio-code-vs-atom/
 * https://eslint.org/
+
