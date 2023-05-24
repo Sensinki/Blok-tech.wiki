@@ -15,11 +15,12 @@ Template engines are used when you want to build web applications quickly. Templ
 
 ## Handlebars
 ![handlebars](https://cdn.hackersandslackers.com/2019/03/handlebars.jpg)
-The main reason I wanted to use Handlebars for this project was Janno's suggestion. But later on I realized that I can easily find solutions with tutorials and that the Handlebars coding style suits me.
+The main reason I wanted to use Handlebars for this project was Janno's suggestion. But later on I realised that I can easily find solutions with tutorials and that the Handlebars coding style suits me.
 
 
 ## Sources
 * https://www.educative.io/answers/what-are-template-engines
 * https://dev.to/alexmercedcoder/intro-to-express-templating-and-api-s-ejs-handlebars-mustache-pug-4al0
 * https://handlebarsjs.com/guide/#what-is-handlebars
+
 
