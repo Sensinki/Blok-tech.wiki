@@ -11,3 +11,5 @@ Following topics:
 ## Sources
 * https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 * https://developer.mozilla.org/en-US/docs/Web/API
+* https://www.giantbomb.com/forums/api-developers-3017/quick-start-guide-to-using-the-api-1427959/
+* https://www.giantbomb.com/api/documentation/
