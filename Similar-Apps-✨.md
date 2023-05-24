@@ -25,3 +25,9 @@ This social networking app geared for gamers is called Noobly. Finding new acqua
 
 
 _This app has a similar vibe to Tinder. It's not quite what I have in mind, but if I wanted to add more features on the app I intended to create, I could gather lot of inspiration I needed from this app._
+
+## Sources 
+* https://gametree.me/
+* https://www.playsum.live/
+* https://noobly.xyz/
+
