@@ -1,5 +1,7 @@
 ## Why to have coding standarts?
-Having a coding standart is helpful for everyone who wants to use a project. The code has to be clean and understandable.
+Having a coding standart is helpful for everyone who wants to use a project. The code has to be clean and understandable. I used Robert C. Martin's book, [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) as a guide. It's a guide to producing [readable, reusable, and refactorable](https://github.com/ryanmcdermott/3rs-of-software-architecture) software in JavaScript.
+
+Maybe not everything is as in the book, but I tried to do my best.
 
 
 ### Files and folders
@@ -31,3 +33,5 @@ I also used root for easier and structured work. That made my work more consiste
 
 ![custom properties](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/costum-properiities.png)
 
+#### Sources
+* https://github.com/ryanmcdermott/clean-code-javascript
