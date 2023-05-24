@@ -17,3 +17,6 @@ Of the few studies I have done on my target audience, [this research](https://ww
 * Chatting
 * Dark mode
 * Filter options (What are you looking for?)
+
+## Sources 
+* https://www.codewithmike.com/do-gamers-share-personality-traits/#:~:text=One%20study%20based%20on%20gaming,their%20game%2C%20and%20creative%20immersion.
