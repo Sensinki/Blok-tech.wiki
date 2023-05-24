@@ -4,8 +4,7 @@
 * https://zellwk.com/blog/frontend-vs-backend/
 
 ## Week 2
-* https://handlebarsjs.com/guide/#what-is-handlebars
-* https://handlebarsjs.com/guide/partials.html#basic-partials
+
 
 ## Week 3
 * https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
