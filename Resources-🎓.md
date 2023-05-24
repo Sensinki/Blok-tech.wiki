@@ -18,3 +18,7 @@
 
 ## Week 4
 * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://wesbos.com/javascript/12-advanced-flow-control/67-promises
+* https://developer.mozilla.org/en-US/docs/Web/CSS/background-size 
+
