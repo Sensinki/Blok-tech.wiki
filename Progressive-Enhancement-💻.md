@@ -14,7 +14,7 @@ https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 You need 3 different layers to apply Progressive Enhancement to the concept. 
 This layers are HTML, CSS and JavaScript file.
 
-HTML is the most basic file that user can see, there is no styling or any other features. CSS is where all the styling is done. And JavaScript is for more complicated functions or features.
+HTML is the most basic file that user can see, there is no styling or any other features. CSS is where all the styling is done and JavaScript is for more complicated functions or features.
 
 ## Examples of Progressive Enhancement 
 ### example 1
