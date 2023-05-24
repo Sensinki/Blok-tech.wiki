@@ -6,3 +6,6 @@ It isn't completed yet. But I will write about following topics.
 * What does the document structure look like in MongoDB?
 * Did you use multiple collections?
 * It can be helpful to visualize the database with diagrams or screenshots of your cluster.
+
+## Sources
+* https://mongoosejs.com/docs/documents.html
