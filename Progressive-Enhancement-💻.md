@@ -16,14 +16,21 @@ This layers are HTML, CSS and JavaScript file.
 HTML is the most basic file that user can see, there is no styling or any other features. CSS is where all the styling is done and JavaScript is for more complicated functions or features.
 
 ## Examples of Progressive Enhancement 
-### example 1
-![example1 (coming soon)](#)
+### YouTube
+![YouTube (youtube logo)](https://blog.ipleaders.in/wp-content/uploads/2020/12/YouTube-2.png)
 
-### example 2
-![example2 (coming soon)](#)
+Consider browsing the YouTube app without a network connection. Users receive nothing. There is a user-friendly 'No connection' notification but the application can still be used, especially if videos have been downloaded. As soon as the network is restored, the app displays 'Back online' and starts syncing the data. Although not perfect, the behavior is far superior to a web program that accomplishes nothing without a network connection.
+
+### Web fonts
+![web fonts (web fonts)](https://blogger.googleusercontent.com/img/a/AVvXsEg3MzeGbLON54zwr0YVn5R65VHeqz9sVDaVxMN2lugQgg79uDYnP7eISbDgwxnlNMBMM6kayR3svQqAgjbCHVdi8uZHjTJWNdpMSaitwLoNa7dhDPTr_UlrirCHP-bLxhU2oKaZIrnsWY5ILOnaBhjrA9CIkPM98yo2dLlkHOcR15VB3rg-LDY-mNrT=w640-h314)
+
+Another example of progressive enhancement is web fonts. Custom fonts may not be supported by all browsers or may take a long time to load when used to style a website. The developer offers a fallback font if the custom font fails to load.
+
 
 My Progressive Enhancement
 Did you make any sketches of your progressive enhancement idea?
 
 ## Sources 
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* https://medium.com/eqs-tech-blog/progressive-enhancement-to-pwas-4315b821b2ad
+* 
