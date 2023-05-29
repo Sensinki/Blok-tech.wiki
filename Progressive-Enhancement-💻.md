@@ -1,4 +1,6 @@
 ## What is Progressive enhancement?
+![progressive enhancement](coming)
+
 Progressive enhancement improves the user's experience. You can do this by providing feedback or making a feature easier. When you turn off JavaScript on a site, the site should still work and the content should still be visible. Only the function becomes less easy, the website should still work. 
 
 So Progressive Enhancement enables the user experience to be improved, you do this using client-side javascript. You can build components that enable the user experience to be improved.
