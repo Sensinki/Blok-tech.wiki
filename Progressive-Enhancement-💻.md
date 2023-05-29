@@ -33,4 +33,4 @@ Did you make any sketches of your progressive enhancement idea?
 ## Sources 
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 * https://medium.com/eqs-tech-blog/progressive-enhancement-to-pwas-4315b821b2ad
-* 
+* https://blog.logrocket.com/understanding-progressive-enhancement/#:~:text=Web%20fonts%20are%20another%20example,developer%20provides%20a%20fallback%20font.
