@@ -27,7 +27,7 @@ Consider browsing the YouTube app without a network connection. Users receive no
 Another example of progressive enhancement is web fonts. Custom fonts may not be supported by all browsers or may take a long time to load when used to style a website. The developer offers a fallback font if the custom font fails to load.
 
 
-My Progressive Enhancement
+## My Progressive Enhancement
 Did you make any sketches of your progressive enhancement idea?
 
 ## Sources 
