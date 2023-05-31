@@ -29,7 +29,7 @@ Consider browsing the YouTube app without a network connection. Users receive no
 Another example of progressive enhancement is web fonts. Custom fonts may not be supported by all browsers or may take a long time to load when used to style a website. The developer offers a fallback font if the custom font fails to load.
 
 
-## How did I apply to my feature?
+## How is it being implemented in my project?
 To make sure my project follows progressive enhancement principles, I've added a feature using forms for the login and sign-up pages. Even if you turn off JavaScript, the forms still work fine. The only thing that won't work is external APIs, but I've included a message using <noscript> to let users know. If you disable CSS, the design might not look perfect, but the login feature and error validations still functions. Additionally, by using semantic HTML, the login feature benefits from improved structure and meaning. Semantic HTML elements enhance accessibility and understanding for users and search engines. 
 This way, everyone can use the login feature no matter their browser settings. It's all about making it easy for everyone to access and use.
 
