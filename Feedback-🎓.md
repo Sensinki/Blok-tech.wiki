@@ -6,7 +6,7 @@ Your files look neat. But you need to improve the wiki more and you can compare 
 
 You also have the structure of the readme file, but don't forget that you need to fill it in before you submit it.
 
-## Feedback of klasgenoot
+## Feedback of a classmate
 
 **30-05-2023**
 
