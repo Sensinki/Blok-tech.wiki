@@ -20,7 +20,7 @@ People also named it external API. A third-party(external) API is developed by s
 * [Public API's on Github](https://github.com/public-api-lists/public-api-lists#games--comics)
 
 ## APIs used in this project
-### GamerPower
+### [GamerPower](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/login-noscript-welcss.png)
 
 
 
