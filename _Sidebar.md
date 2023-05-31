@@ -24,7 +24,7 @@
 ## Client-side
 * [Progressive Enhancement 💻](https://github.com/Sensinki/Blok-tech/wiki/Progressive-Enhancement-%F0%9F%92%BB)
 * [API's Research 💻](https://github.com/Sensinki/Blok-tech/wiki/API's-Research-%F0%9F%92%BB)
-* [Client-side Component 💻](https://github.com/Sensinki/Blok-tech/wiki/Client-side-Component-%F0%9F%92%BB)
+* [JavaScript 💻](https://github.com/Sensinki/Blok-tech/wiki/JavaScript-%F0%9F%92%BB)
 
 ## Meta 
 * [Feedback 🎓](https://github.com/Sensinki/Blok-tech/wiki/Feedback-%F0%9F%8E%93)
