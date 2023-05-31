@@ -1,5 +1,5 @@
 ## What is Progressive enhancement?
-![progressive enhancement](coming)
+![progressive enhancement](https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/progressive_enhancement.png)
 
 Progressive enhancement improves the user's experience. You can do this by providing feedback or making a feature easier. When you turn off JavaScript on a site, the site should still work and the content should still be visible. Only the function becomes less easy, the website should still work. 
 
@@ -30,7 +30,22 @@ Another example of progressive enhancement is web fonts. Custom fonts may not be
 
 
 ## How did I apply to my feature?
-Did you make any sketches of your progressive enhancement idea?
+To make sure my project follows progressive enhancement principles, I've added a feature using forms for the login and sign-up pages. Even if you turn off JavaScript, the forms still work fine. The only thing that won't work is external APIs, but I've included a message using <noscript> to let users know. If you disable CSS, the design might not look perfect, but the login feature and error validations still functions. Additionally, by using semantic HTML, the login feature benefits from improved structure and meaning. Semantic HTML elements enhance accessibility and understanding for users and search engines. 
+This way, everyone can use the login feature no matter their browser settings. It's all about making it easy for everyone to access and use.
+
+### Some images
+#### No JavaScript | No CSS
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/noscript-nocss.png" width="700px">
+
+#### No JavaScript | With CSS
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/noscript-welcss.png" width="700px">
+
+#### With JavaScript | No CSS
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/welscript-nocss.png" width="700px">
+
+#### With JavaScript | With CSS
+<img src="https://github.com/Sensinki/Blok-tech/blob/main/static/wiki-images/welscript-welcss.png" width="700px">
+
 
 ## Sources 
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
