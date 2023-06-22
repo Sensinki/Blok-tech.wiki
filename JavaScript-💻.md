@@ -109,6 +109,6 @@ I made a responsive app/website, users can use it on any technological device. I
 I am not sure if this is a good example of client-side JavaScript but I used a library named [Axios](https://axios-http.com/docs/intro). Axios is a promise-based HTTP client library for making AJAX requests in JavaScript.
 
 ## Sources 
-* https://www.javatpoint.com/es5-vs-es6#:~:text=Difference%20between%20ES5%20and%20ES6&text=ES5%20supports%20primitive%20data%20types,symbol'%20for%20supporting%20unique%20values.
+* https://www.javatpoint.com/es5-vs-es6#:~:text=Difference%20between%20ES5%20and%20ES6&text=ES5%20supports%20primitive%20data%20types,symbol'%20for%20supporting%20unique%20values
 * https://openai.com/blog/chatgpt
 
